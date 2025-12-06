@@ -3,7 +3,7 @@ langchain-openai==0.2.2
 langchain-community
 langchain-chroma
 tavily-python
-gradio==4.44
+gradio==5.31.0
 python-dotenv
 rich
 faiss-cpu
